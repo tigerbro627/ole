@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "onelevelenchanting",
+  "version": "${version}",
+  "name": "One Level Enchanting",
+  "description": "Enchanting tables and anvils charge a flat 1 level per enchantment added. Renaming always costs 1 level. Uses only vanilla assets; server-side, vanilla clients can join.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": ["onelevelenchanting.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
